@@ -1,0 +1,49 @@
+# ── STM32CubeIDE Build Artifacts ──────────────────────────────────────────────
+STM32CubeIDE/Debug/
+STM32CubeIDE/Release/
+STM32CubeIDE/*.launch
+
+# ── Eclipse / STM32CubeIDE Workspace ──────────────────────────────────────────
+.metadata/
+workspace_headless/
+.settings/
+.cproject
+.project
+
+# ── ELF / Binary artifacts ────────────────────────────────────────────────────
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.d
+*.o
+*.a
+
+# ── Python ────────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+tempCodeRunnerFile.python
+
+# ── Data / Logs ───────────────────────────────────────────────────────────────
+targets.txt
+*.log
+
+# ── OS / Editor ───────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/
+
+# ── Personal memory files (agent-generated) ───────────────────────────────────
+MEMORY.md
+memory/
