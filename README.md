@@ -1,7 +1,7 @@
-# STM32F407G — Real-Time PDM Audio Processing with Live Visualizer
+# stm32-pdm-voice-gate
 
-> **MP45DT02 PDM Microphone → CIC Decimation → Noise Gate → CS43L22 DAC**  
-> Firmware for the STM32F407G-DISC1 board + Python live-plot tool using pyOCD.
+> **MP45DT02 PDM Microphone → CIC Decimation → Adaptive Noise Gate → CS43L22 DAC**  
+> Real-time voice processing firmware for the **STM32F407G-DISC1** board, featuring a soft-knee noise gate, AGC, VAD, and a Python live visualizer over SWD via pyOCD.
 
 ---
 
